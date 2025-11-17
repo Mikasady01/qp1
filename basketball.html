@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Basketball – Steppe Dunk</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-black.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="main_styles.css">
+</head>
+<body id="myPage">
+
+<!-- Sidebar -->
+<nav class="w3-sidebar w3-bar-block w3-white w3-card w3-animate-left w3-xxlarge" style="display:none;z-index:2" id="mySidebar">
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-display-topright w3-text-teal">Close
+    <i class="fa fa-remove"></i>
+  </a>
+  <a href="main.html" class="w3-bar-item w3-button">Main Page</a>
+  <a href="gym.html" class="w3-bar-item w3-button">Gymnastics</a>
+  <a href="tennis.html" class="w3-bar-item w3-button">Tennis</a>
+  <a href="boxing.html" class="w3-bar-item w3-button">Box</a>
+  <a href="swimming.html" class="w3-bar-item w3-button">Swimming</a>
+  <a href="basketball.html" class="w3-bar-item w3-button">Basketball</a>
+</nav>
+
+<!-- Navbar -->
+<div class="w3-top">
+ <div class="w3-bar w3-theme-d2 w3-left-align">
+    <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-hover-white w3-theme-d2" href="javascript:void(0);" onclick="openNav()"><i class="fa fa-bars"></i></a>
+    <a href="main.html" class="w3-bar-item w3-button w3-teal"><i class="fa fa-home w3-margin-right"></i>Main Page</a>
+    <a href="gym.html" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Gymnastics</a>
+    <a href="tennis.html" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Tennis</a>
+    <a href="boxing.html" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Box</a>
+    <a href="swimming.html" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Swimming</a>
+    <a href="basketball.html" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Basketball</a>
+  </div>
+</div>
+
+<!-- Image Header -->
+<div class="w3-display-container w3-animate-opacity">
+  <img src="media/basket_header.jpg" alt="Basketball court" style="width:100%;min-height:350px;max-height:600px;">
+  <div class="w3-container w3-display-bottomleft w3-margin-bottom">  
+    <button onclick="document.getElementById('signup').style.display='block'" class="w3-button w3-xlarge w3-theme w3-hover-teal">Want to sign up?</button>
+  </div>
+</div>
+
+<!-- Modal -->
+<div id="signup" class="w3-modal">
+  <div class="w3-modal-content w3-card-4 w3-animate-top">
+    <header class="w3-container w3-teal w3-display-container"> 
+      <span onclick="document.getElementById('signup').style.display='none'" class="w3-button w3-teal w3-display-topright"><i class="fa fa-remove"></i></span>
+      <h4>Thank you for your interest in Steppe Dunk!</h4>
+      <h5>Our coaches will be happy to guide you <i class="fa fa-smile-o"></i></h5>
+    </header>
+    <div class="w3-container">
+      <p>Contact Steppe Dunk management to learn more: +7 (707) 563-95-27</p>
+    </div>
+    <footer class="w3-container w3-teal">
+      <p>&copy; Steppe Dunk Basketball Club</p>
+    </footer>
+  </div>
+</div>
+
+<!-- Video -->
+<div class="basket_vid">
+  <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/fjbxzO4NJQw?si=VSEOcw5rFBnuk09i" 
+  title="YouTube video player" frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+<!-- About Classes -->
+<div class="w3-row-padding w3-padding-64 w3-theme-l1">
+  <div class="w3-quarter">
+    <h2>About classes</h2>
+    <p>Steppe Dunk offers basketball training for children, youth, and adults. Sessions are structured to match the level of each group, with options for beginners and advanced players. Both group and individual lessons are available.</p>
+  </div>
+
+  <div class="w3-quarter">
+    <div class="w3-card w3-white">
+      <img src="media/basket_children.png" style="width:100%" alt="Children training">
+      <div class="w3-container">
+        <h3>Children’s Groups</h3>
+        <p>Weekend sessions with fun drills</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="w3-quarter">
+    <div class="w3-card w3-white">
+      <img src="media/basket_adults.png" style="width:100%" alt="Adults training">
+      <div class="w3-container">
+        <h3>Adult Sessions</h3>
+        <p>Evening training on weekdays</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="w3-quarter">
+    <div class="w3-card w3-white">
+      <img src="media/basket_individual.png" style="width:100%" alt="Individual coaching">
+      <div class="w3-container">
+        <h3>Individual Lessons</h3>
+        <p>Personalized coaching by request</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Schedule -->
+<div class="w3-container w3-padding-64 w3-center">
+  <h2>Class Schedule</h2>  
+  <table class="w3-table-all w3-centered">
+    <tr>
+      <th>Group</th>
+      <th>Days</th>
+      <th>Time</th>
+    </tr>
+    <tr>
+      <td>Children (beginners)</td>
+      <td>Saturday – Sunday</td>
+      <td>11:00 – 12:30</td>
+    </tr>
+    <tr>
+      <td>Youth (intermediate)</td>
+      <td>Tuesday & Thursday</td>
+      <td>17:30 – 19:00</td>
+    </tr>
+    <tr>
+      <td>Adults (open)</td>
+      <td>Mon, Wed, Fri</td>
+      <td>19:00 – 20:30</td>
+    </tr>
+  </table>
+</div>
+
+<!-- Pricing -->
+<div class="w3-row-padding w3-center w3-padding-64">
+  <h2>PRICING</h2>
+  <p>Choose a plan that works for you</p><br>
+  <div class="w3-third w3-margin-bottom">
+    <ul class="w3-ul w3-border w3-hover-shadow">
+      <li class="w3-theme"><p class="w3-xlarge">Children</p></li>
+      <li class="w3-padding-16">Weekend group sessions</li>
+      <li class="w3-padding-16"><h2>20,000 ₸<span class="w3-opacity"> per month</span></h2></li>
+    </ul>
+  </div>
+  <div class="w3-third w3-margin-bottom">
+    <ul class="w3-ul w3-border w3-hover-shadow">
+      <li class="w3-theme-l2"><p class="w3-xlarge">Adults</p></li>
+      <li class="w3-padding-16">Evening group training</li>
+      <li class="w3-padding-16"><h2>Contact for rates</h2></li>
+    </ul>
+  </div>
+  <div class="w3-third w3-margin-bottom">
+    <ul class="w3-ul w3-border w3-hover-shadow">
+      <li class="w3-theme"><p class="w3-xlarge">Individual</p></li>
+      <li class="w3-padding-16">Personal coaching</li>
+      <li class="w3-padding-16"><h2>On request</h2></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Location -->
+<div class="w3-container w3-padding-64 w3-center">
+  <h2>Our location</h2>
+  <p>NU Sports Complex, pr. Kabanbai Batyr 53, Building 3A, 1st floor</p>
+  <a href="https://yandex.kz/maps/org/steppe_dunk/182942199432/" target="_blank">
+    <img src="media/basket_location.png" alt="Steppe Dunk Location" width="480">
+  </a>
+</div>
+
+<!-- Contact -->
+<div class="w3-container w3-padding-64 w3-theme-l5" id="contact">
+  <div class="w3-row">
+    <div class="w3-col m5">
+      <div class="w3-padding-16"><span class="w3-xlarge w3-border-teal w3-bottombar">Contact Us</span></div>
+      <p><i class="fa fa-map-marker w3-text-teal w3-xlarge"></i>  NU Sports Complex, Astana</p>
+      <p><i class="fa fa-phone w3-text-teal w3-xlarge"></i>  +7 (707) 563-95-27</p>
+      <p><i class="fa fa-envelope w3-text-teal w3-xlarge"></i>  steppe.dunk@gmail.com</p>
+    </div>
+    <div class="w3-col m7">
+      <form class="w3-container w3-card-4 w3-padding-16 w3-white">
+        <label>Community opinion:</label>
+        <p><q>Convenient location inside NU, friendly coaches, and fun atmosphere.</q></p>
+        <hr>
+        <p><q>Great for kids, but also challenging sessions for adults. Really feels like a basketball family.</q></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="w3-container w3-padding-32 w3-theme-d1 w3-center">
+  <h4>Follow Us</h4>
+  <a class="w3-button w3-large w3-teal" href="https://www.instagram.com/steppe.dunk/" title="Instagram"><i class="fa fa-instagram"></i></a>
+  <p>Powered by <a href="https://www.w3schools.com/w3css/" target="_blank">w3.css</a></p>
+  <div style="position:relative;bottom:100px;z-index:1;" class="w3-tooltip w3-right">
+    <span class="w3-text w3-padding w3-teal w3-hide-small">Go To Top</span>   
+    <a class="w3-button w3-theme" href="#myPage"><i class="fa fa-chevron-circle-up w3-xlarge"></i></a>
+  </div>
+</footer>
+
+<script>
+function w3_open() {
+  var x = document.getElementById("mySidebar");
+  x.style.width = "300px";
+  x.style.paddingTop = "10%";
+  x.style.display = "block";
+}
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+}
+function openNav() {
+  var x = document.getElementById("navDemo");
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+  }
+}
+</script>
+
+</body>
+</html>
+

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>W3.CSS Template</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://www.w3schools.com/lib/w3-theme-black.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="main_styles.css">
+</head>
+<body id="myPage">
+
+
+<!-- Navbar -->
+<div class="w3-top">
+ <div class="w3-bar w3-theme-d2 w3-left-align">
+    <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-hover-white w3-theme-d2" href="javascript:void(0);" onclick="openNav()"><i class="fa fa-bars"></i></a>
+    <a href="main.html" class="w3-bar-item w3-button w3-teal"><i class="fa fa-home w3-margin-right"></i>Main Page</a>
+    <a href="gym.html" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Gymnastics</a>
+    <a href="tennis.html" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Tennis</a>
+    <a href="boxing.html" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Box</a>
+    <a href="swimming.html" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Swimming</a>
+    <a href="basketball.html" class="w3-bar-item w3-button w3-hide-small w3-hover-white">Basketball</a>
+  </div>
+
+  <!-- Navbar on small screens -->
+  <div id="navDemo" class="w3-bar-block w3-theme-d2 w3-hide w3-hide-large w3-hide-medium">
+    <a href="main.html" class="w3-bar-item w3-button">Main Page</a>
+    <a href="gym.html" class="w3-bar-item w3-button">Gymnastics</a>
+    <a href="tennis.html" class="w3-bar-item w3-button">Tennis</a>
+    <a href="boxing.html" class="w3-bar-item w3-button">Box</a>
+    <a href="swimming.html" class="w3-bar-item w3-button">Swimming</a>
+    <a href="basketball.html" class="w3-bar-item w3-button">Basketball</a>
+  </div>
+</div>
+
+<!-- Image Header -->
+<div class="w3-display-container w3-animate-opacity">
+  <img src="media/image1.png" alt="boxing rink" style="width:100%;min-height:350px;max-height:600px;">
+  <div class="w3-container w3-display-bottomleft w3-margin-bottom">  
+    <button onclick="document.getElementById('id01').style.display='block'" class="w3-button w3-xlarge w3-theme w3-hover-teal" title="Go To W3.CSS">Want to sign up?</button>
+  </div>
+</div>
+
+<!-- Team Container -->
+ <div id="div1">
+<div class="w3-container w3-padding-64 w3-center" id="team">
+<h2>Our Coach - Olzhas Tortogulov</h2>
+<p>Mr. Tortogulov is a Master of Sports of the Republic of Kazakhstan. <br>
+     Multiple winner of national and international boxing championships and tournaments.</p>
+
+</div>
+</div>
+
+<div class="w3-center">
+  <video width="600" controls>
+    <source src="media/video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+
+<div class="w3-row"><br>
+</div>
+
+  <div class="gallery">
+    <img src="media/image2.png" alt="Photo 1">
+    <img src="media/image3.png" alt="Photo 2">
+    <img src="media/image4.png" alt="Photo 3">
+  </div>
+<!-- Coaches Row -->
+<div class="w3-row-padding w3-padding-64 w3-theme-l1" id="work">
+
+<div class="w3-quarter">
+<h2>About classes</h2>
+<p>Coach Olzhas Tortogulov works with athletes of different age groups, offering both group and individual training sessions. With extensive experience in boxing, he is a demanding yet supportive coach who focuses on discipline, technique, and personal growth. His classes are dynamic and structured, helping students improve their physical fitness, master boxing skills, and build confidence.</p>
+</div>
+
+<div class="w3-quarter">
+<div class="w3-card w3-white">
+  <img src="media/image5.png" alt="Photo of students" style="width:100%">
+  <div class="w3-container">
+  <h3>Classes with children</h3>
+  <p>They are always fun</p>
+  </div>
+  </div>
+</div>
+
+<div class="w3-quarter">
+<div class="w3-card w3-white">
+  <img src="media/image7.png" alt="Individual sessions" style="width:100%">
+  <div class="w3-container">
+  <h3>Individual coaching sessions</h3>
+  <p>Tailored for your needs </p>
+  </div>
+  </div>
+</div>
+
+<div class="w3-quarter">
+<div class="w3-card w3-white">
+  <img src="media/image6.png" alt="NU students" style="width:100%">
+  <div class="w3-container">
+  <h3>NU community</h3>
+  <p>NU students and some of our professors take boxing classes</p>
+  </div>
+  </div>
+</div>
+
+</div>
+
+
+<div class="w3-container w3-padding-64 w3-center">
+   <h2>Class Schedule</h2>  
+  <table id="boxtime" border="1">
+    <tr>
+      <th>Category</th>
+      <th>Time</th>
+    </tr>
+    <tr>
+      <td>Mixed Group</td>
+      <td>M/W/F 20:00-21:45 or T/R/Sat 18:00-19:30</td>
+    </tr>
+    <tr>
+      <td>Mini Group</td>
+      <td>M/W/F 19:00-20:30</td>
+    </tr>
+    <tr>
+      <td>Children’s Group</td>
+      <td>M/W/F 18:00-19:00</td>
+    </tr>
+    <tr>
+      <td>Women’s Group</td>
+      <td>T/R/Sat 19:00-20:30</td>
+    </tr>
+    <tr>
+      <td>Individual Lessons</td>
+      <td>Flexible, by appointment</td>
+    </tr>
+  </table>
+  </div>
+<!-- Pricing Row -->
+<div class="w3-row-padding w3-center w3-padding-64" id="pricing">
+    <h2>PRICING</h2>
+    <p>Choose a pricing plan that fits your needs.</p><br>
+    <div class="w3-third w3-margin-bottom">
+      <ul class="w3-ul w3-border w3-hover-shadow">
+        <li class="w3-theme">
+          <p class="w3-xlarge">Large groups</p>
+        </li>
+        <li class="w3-padding-16"><b>Up to 20 people</b></li>
+        <li class="w3-padding-16"><b>Endless</b> Support</li>
+        <li class="w3-padding-16">
+          <h2 class="w3-wide"></i> 25,000 ₸</h2>
+          <span class="w3-opacity">per month</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="w3-third w3-margin-bottom">
+      <ul class="w3-ul w3-border w3-hover-shadow">
+        <li class="w3-theme-l2">
+          <p class="w3-xlarge">Individual classes</p>
+        </li>
+        <li class="w3-padding-16"><b>1 on 1 </b></li>
+        <li class="w3-padding-16"><b>All the attention</b></li>
+        <li class="w3-padding-16"><b>Endless</b> Support</li>
+        <li class="w3-padding-16">
+          <h2 class="w3-wide"></i> 70,000 ₸+</h2>
+          <span class="w3-opacity">per month</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="w3-third w3-margin-bottom">
+      <ul class="w3-ul w3-border w3-hover-shadow">
+        <li class="w3-theme">
+          <p class="w3-xlarge">Mini groups</p>
+        </li>
+        <li class="w3-padding-16"><b>Up to 6 people</b> </li>
+        <li class="w3-padding-16"><b>Endless</b> Support</li>
+        <li class="w3-padding-16">
+          <h2 class="w3-wide"></i> 35,000 ₸</h2>
+          <span class="w3-opacity">per month</span>
+      </ul>
+    </div>
+</div>
+
+ <div>
+<div class="w3-container w3-padding-64 w3-center">
+<h2>Our location</h2>
+<p>We are located in the Athletic Centre on the campus of Nazarbayev University.</p>
+<a href="https://2gis.kz/astana/search/Боксёрский%20клуб%20Олжаса%20Тортогулова?m=71.3972%2C51.087455%2F15.13%2Fr%2F-12.57" target="_blank">
+  <img src="media/location_box.png" alt="2Gis Location" width="480"> </a>
+</div>
+
+
+<!-- Contact Container -->
+<div class="w3-container w3-padding-64 w3-theme-l5" id="contact">
+  <div class="w3-row">
+    <div class="w3-col m5">
+      <div class="w3-padding-16"><span class="w3-xlarge w3-border-teal w3-bottombar">Contact Us</span></div>
+        <h3>Address</h3>
+        <p>53/3 Kabanbay Batyr Avenue, Astana, Nazarbayev University Athletic Center</p>
+        <p><i class="fa fa-map-marker w3-text-teal w3-xlarge"></i>  Astana, Kazakhstan</p>
+        <p><i class="fa fa-phone w3-text-teal w3-xlarge"></i>  +77471054613</p>
+      </div>
+    <div class="w3-col m7">
+      <form class="w3-container w3-card-4 w3-padding-16 w3-white" action="/action_page.php" target="_blank">
+        <div class="w3-section">      
+          <label>Reviews from 2GIS:</label>
+          <p><q>Olzhas agai is the best coach! The workouts are fire 🔥, the gym is spacious, the atmosphere is comfortable, and most importantly — the results are amazing 👍🏼👍🏼👍🏼</q></p>
+          <hr>
+          <p><q>They provide a solid boxing foundation, I learned to stand up for myself, the training feels like Olympic-level, and I won all the competitions while training here.</q></p>
+          <hr>
+          <p><q>The gym offers an excellent coach with extensive experience, well-balanced training sessions, and a professional approach to everything and everyone. I’ve been training here for quite a while, and I can say all this with confidence.</q></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<!-- Footer -->
+<footer class="w3-container w3-padding-32 w3-theme-d1 w3-center">
+  <h4>Follow Us</h4>
+  <a class="w3-button w3-large w3-teal" href="https://www.instagram.com/tortogulov_olzhas/" title="Google +"><i class="fa fa-instagram"></i></a>
+
+  <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
+
+  <div style="position:relative;bottom:100px;z-index:1;" class="w3-tooltip w3-right">
+    <span class="w3-text w3-padding w3-teal w3-hide-small">Go To Top</span>   
+    <a class="w3-button w3-theme" href="#myPage"><span class="w3-xlarge">
+    <i class="fa fa-chevron-circle-up"></i></span></a>
+  </div>
+</footer>
+
+<script>
+// Script for side navigation
+function w3_open() {
+  var x = document.getElementById("mySidebar");
+  x.style.width = "300px";
+  x.style.paddingTop = "10%";
+  x.style.display = "block";
+}
+
+// Close side navigation
+function w3_close() {
+  document.getElementById("mySidebar").style.display = "none";
+}
+
+// Used to toggle the menu on smaller screens when clicking on the menu button
+function openNav() {
+  var x = document.getElementById("navDemo");
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+  }
+}
+</script>
+
+</body>
+</html>
